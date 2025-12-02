@@ -19,8 +19,8 @@ Visit the [Releases page](https://github.com/GeniusPilot2016/NeoBleeper/releases
 
 ## Compatibility Notes
 
-- NeoBleeper runs on both **x64** and **ARM64** Windows devices.
-- User permissions may be required to access the PC Speaker hardware.
+- NeoBleeper has both **x64** and **ARM64** versions.
+- User permissions may be required to access the system speaker (aka PC Speaker) hardware.
 
 ---
 
