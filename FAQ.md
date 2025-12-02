@@ -42,3 +42,7 @@ Yes! You can view, contribute, or fork the code on [GitHub](https://github.com/G
 
 Still need help?  
 Open an issue on GitHub or start a discussion!
+
+For help, see the [Troubleshooting Guide](https://github.com/GeniusPilot2016/NeoBleeper/blob/master/docs/TROUBLESHOOTING.md).
+
+See the [Manual](https://github.com/GeniusPilot2016/NeoBleeper/blob/master/docs/MANUAL.md) for details on features and usage.
