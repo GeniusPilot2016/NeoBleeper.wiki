@@ -26,7 +26,7 @@ Want to help make NeoBleeper even better? Contributions are welcome!
 
 ## Code of Conduct
 
-All contributors are expected to follow the project's [Code of Conduct](CODE_OF_CONDUCT.md).
+All contributors are expected to follow the project's [Code of Conduct](https://github.com/GeniusPilot2016/NeoBleeper/blob/master/CODE_OF_CONDUCT.md).
 
 ---
 
