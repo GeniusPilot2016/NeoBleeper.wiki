@@ -37,6 +37,8 @@ NeoBleeper uses artificial intelligence to help users create music easily with t
 
 Explore, experiment, and let NeoBleeper's AI spark your creativity—just keep your prompts musical!
 
-For help, see the [Troubleshooting Guide](../docs/Troubleshooting.md).
+---
 
-See the [Manual](../docs/Manual.md) for details on features and usage.
+For help, see the [Troubleshooting Guide](https://github.com/GeniusPilot2016/NeoBleeper/blob/master/docs/TROUBLESHOOTING.md).
+
+See the [Manual](https://github.com/GeniusPilot2016/NeoBleeper/blob/master/docs/MANUAL.md) for details on features and usage.
