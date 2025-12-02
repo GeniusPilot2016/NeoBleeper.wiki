@@ -1,36 +1,27 @@
 # Installation Guide
 
-Welcome to NeoBleeper! Follow these steps to install and run NeoBleeper on your system.
+Learn how to install NeoBleeper and get started making AI-powered tunes!
 
-## Prerequisites
+## System Requirements
 
-- **Operating System:** Windows 10 1809 or higher 64 bit or ARM64 edition
-- **PC Speaker:** (Optional, but recommended) An actual system speaker/motherboard speaker for authentic sound
+- **OS:** Windows 10 Version 1809 or newer (64-bit or ARM64)
+- **.NET Framework:** No manual installation needed—NeoBleeper includes an embedded .NET runtime.
 
-## Steps
+## Downloading NeoBleeper
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/GeniusPilot2016/NeoBleeper.git
-   ```
+Visit the [Releases page](https://github.com/GeniusPilot2016/NeoBleeper/releases) and download the latest `.zip` release.
 
-2. **Build the Project**
-   - Open NeoBleeper in Visual Studio or your preferred C# IDE.
-   - Restore any NuGet packages if prompted.
-   - Build the solution.
+## Installation Steps
 
-3. **Run NeoBleeper**
-   - Start the application from Visual Studio or by running the generated executable.
+1. **Download the `.zip` file** from the Releases.
+2. **Extract the contents** to a folder of your choice.
+3. **Run `NeoBleeper.exe`**—no installation required! All dependencies are included.
 
-4. **Troubleshooting**
-   - Ensure your system speaker (aka PC speaker) is enabled in BIOS/UEFI.
-   - Make sure all dependencies are installed.
-   - Check GitHub issues for help.
+## Compatibility Notes
 
-## Notes
-
-Some modern systems may not have a functional system speaker. NeoBleeper can still synthesize sounds and play through the regular audio system.
+- NeoBleeper runs on both **x64** and **ARM64** Windows devices.
+- User permissions may be required to access the PC Speaker hardware.
 
 ---
 
-See [FAQ](FAQ) for common questions.
+If you encounter issues with startup or compatibility, please check the [FAQ](FAQ) or open an issue on GitHub.
